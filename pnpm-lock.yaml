@@ -30,7 +30,7 @@ importers:
         specifier: ^19.2.6
         version: 19.2.6(react@19.2.6)
       tailwind-merge:
-        specifier: ^3.6.0
+        specifier: 3.6.0
         version: 3.6.0
       tailwindcss:
         specifier: ^4.3.0
