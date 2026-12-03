@@ -1,15 +1,15 @@
 # Deploy
 
-The site is static and hosted on Cloudflare Pages, connected to the GitHub repo. Every push to `main` deploys automatically.
+The site is static and hosted on Cloudflare Workers (static assets), connected to the GitHub repo. Every push to `main` deploys automatically.
 
-## Pages project settings
+## Worker settings
 
-- Framework preset: Astro
+- Worker name: `aq-tech` (must match `name` in `wrangler.jsonc`)
 - Build command: `pnpm build`
-- Build output directory: `dist`
+- Deploy command: `npx wrangler deploy`
 - Custom domain: `aqtech.com.ar`
 
-Pages serves `page.html` at `/page`, so the legal URLs (`/politica-de-privacidad`, etc.) work with no extra config.
+`wrangler.jsonc` points the assets at `dist/`. The default HTML handling serves `page.html` at `/page`, so the legal URLs (`/politica-de-privacidad`, etc.) work with no extra config.
 
 ## Steps
 
@@ -19,12 +19,12 @@ Pages serves `page.html` at `/page`, so the legal URLs (`/politica-de-privacidad
    pnpm install --frozen-lockfile
    pnpm build
    ```
-2. **Push to `main`.** Pages builds and deploys. Follow the build in the Cloudflare dashboard under Workers & Pages.
+2. **Push to `main`.** Cloudflare builds and deploys. Follow the build in the Cloudflare dashboard under Workers & Pages.
 3. **Check the live site.** Open https://aqtech.com.ar in a private window and send a test message through the contact form. Then run `curl -I https://aqtech.com.ar/politica-de-privacidad`: it must return `HTTP 200`, not a redirect or a 404.
 
 ## Rollback
 
-In the Pages project, open **Deployments**, pick the last good deploy and choose **Rollback**.
+In the `aq-tech` Worker, open **Deployments**, pick the last good version and choose **Rollback**.
 
 ## Email
 

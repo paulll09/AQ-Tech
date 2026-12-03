@@ -4,7 +4,7 @@ import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
   site: "https://aqtech.com.ar",
-  // Emit page.html instead of page/index.html so Cloudflare Pages serves
+  // Emit page.html instead of page/index.html so Cloudflare serves
   // clean URLs (no trailing slash) with 200 instead of a directory redirect.
   build: { format: "file" },
   trailingSlash: "never",

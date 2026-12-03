@@ -1,0 +1,9 @@
+{
+  "name": "aq-tech",
+  "compatibility_date": "2026-11-01",
+  // Static site only: serve the Astro build output, no Worker script.
+  // The default html_handling serves /page from page.html.
+  "assets": {
+    "directory": "./dist"
+  }
+}
