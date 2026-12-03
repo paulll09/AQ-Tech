@@ -1,20 +1,34 @@
 # Deploy
 
-The site is static. Hostinger serves `public_html`; Cloudflare sits in front as a proxy and does not cache the HTML.
+The site is static and hosted on Cloudflare Pages, connected to the GitHub repo. Every push to `main` deploys automatically.
+
+## Pages project settings
+
+- Framework preset: Astro
+- Build command: `pnpm build`
+- Build output directory: `dist`
+- Custom domain: `aqtech.com.ar`
+
+Pages serves `page.html` at `/page`, so the legal URLs (`/politica-de-privacidad`, etc.) work with no extra config.
 
 ## Steps
 
-1. **Back up what is live.** In Hostinger's File Manager, compress `public_html` and download the zip. This is the only copy of production outside this repo.
-2. **Build from a clean tree.**
+1. **Build locally from a clean tree.**
    ```sh
    git status          # must be clean
    pnpm install --frozen-lockfile
    pnpm build
    ```
-3. **Upload the contents of `dist/`, not the folder itself.** `public_html/index.html` must exist after the upload, not `public_html/dist/index.html`.
-4. **Upload `.htaccess` too.** It is a hidden file, so make sure the File Manager shows hidden files. It serves the clean legal URLs (`/politica-de-privacidad`, etc.) with a 200. If `public_html` already has an `.htaccess`, merge the rules instead of overwriting it.
-5. **Replace `index.html`.** Files in `_astro/` have hashed names, so new ones never collide with old ones. Leftover old files are harmless and can be removed later.
-6. **Check the live site.** Open https://aqtech.com.ar in a private window and send a test message through the contact form. Then run `curl -I https://aqtech.com.ar/politica-de-privacidad`: it must return `HTTP 200`, not a redirect or a 404.
+2. **Push to `main`.** Pages builds and deploys. Follow the build in the Cloudflare dashboard under Workers & Pages.
+3. **Check the live site.** Open https://aqtech.com.ar in a private window and send a test message through the contact form. Then run `curl -I https://aqtech.com.ar/politica-de-privacidad`: it must return `HTTP 200`, not a redirect or a 404.
+
+## Rollback
+
+In the Pages project, open **Deployments**, pick the last good deploy and choose **Rollback**.
+
+## Email
+
+`contacto@aqtech.com.ar` uses Cloudflare Email Routing and forwards to Gmail. Replies go out through Gmail "Send mail as". Keep a single SPF record that includes both Cloudflare and Google.
 
 ## Rules
 
