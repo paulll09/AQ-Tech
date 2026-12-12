@@ -51,17 +51,16 @@ La formulación más filosa del brief es "Sin rodeos, sin agencias". El hero que
 
 ## Evidence on Hand
 
-Tres sistemas en producción, cada uno con URL pública:
+Dos sistemas en producción, cada uno con URL pública:
 
 | Cliente | Sistema | URL |
 |---|---|---|
 | Bar Bulgaria | Menú digital, pedidos por WhatsApp, panel admin en tiempo real | bulgariabar.com |
 | Burgers Boss | Menú digital, análisis de ventas, cierre de caja diario | burgersboss.com.ar |
-| Club del Bosque Pádel | Reserva de canchas, pagos con Mercado Pago, gestión de socios | clubdelbosquepadel.com |
 
 Puntos de contacto confirmados: WhatsApp `+54 9 3716 40-0743`, Instagram `@aqtechoficial`.
 
-**Lo que hoy NO está en el sitio:** ningún screenshot de los tres sistemas, ninguna foto ni nombre de nadie del equipo, y el teléfono del brief no aparece en ningún lado.
+**Lo que hoy NO está en el sitio:** ningún screenshot de los dos sistemas, ninguna foto ni nombre de nadie del equipo, y el teléfono del brief no aparece en ningún lado.
 
 ## Open Decisions
 

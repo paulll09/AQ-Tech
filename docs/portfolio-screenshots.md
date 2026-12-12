@@ -2,7 +2,7 @@
 
 Place the files in `public/portfolio/` (create the folder).
 
-`src/components/Portfolio.astro` expects these three files. Each card renders
+`src/components/Portfolio.astro` expects these two files. Each card renders
 without its screenshot when the file is missing, so nothing breaks while they
 are pending — the card simply goes back to being text only.
 
@@ -10,7 +10,6 @@ are pending — the card simply goes back to being text only.
 |---|---|---|
 | `bulgaria.webp` | Bar Bulgaria | The digital menu on a phone, cart open |
 | `burgers-boss.webp` | Burgers Boss | The admin panel on the daily cash close |
-| `club-del-bosque.webp` | Club del Bosque Pádel | The court booking calendar, slots taken and free |
 
 ## Requirements
 

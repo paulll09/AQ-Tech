@@ -137,17 +137,6 @@ Funcionalidades:
 - Cierre de caja diario
 - Pedidos por WhatsApp
 
-— Club del Bosque Pádel —
-Categoría: Sistema de Reservas
-URL: https://clubdelbosquepadel.com
-Descripción: Sistema integral de reservas de canchas con pagos online vía Mercado Pago, panel administrativo completo, calendario en tiempo real y gestión de socios.
-Funcionalidades:
-- Reservas online 24/7
-- Pagos con Mercado Pago
-- Panel administrativo
-- Calendario en tiempo real
-- Gestión de socios
-
 
 ----------------------------------------------------------------
 PROCESO DE TRABAJO
